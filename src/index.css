@@ -1,0 +1,15 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+section{
+  display: flex;
+  justify-content: center;
+  background-color: rgb(3, 86, 3);
+  color: gray;
+  height: 100vh;
+}
+
+
